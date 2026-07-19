@@ -1,0 +1,4 @@
+# The store builds tildagon.json / metadata.json from tildagon.toml, so keep
+# our local (deploy-time) copies out of the published package.
+tildagon.json export-ignore
+metadata.json export-ignore

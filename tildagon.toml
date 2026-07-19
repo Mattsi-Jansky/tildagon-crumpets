@@ -1,0 +1,14 @@
+[app]
+name = "CRUMPETS!"
+category = "Apps"
+wifi_preference = false
+
+[entry]
+class = "HelloCrumpets"
+
+[metadata]
+author = "Qiao and Mattsi"
+license = "MIT"
+url = "https://tildagon.badge.emfcamp.org/"
+description = "Crumpets are a savory delicacy, you can get some for free from Bodgem on Wye"
+version = "0.0.1"
